@@ -2,6 +2,7 @@
 name = "deepgravity"
 version = "0.1.0"
 description = "DeepGravity mobility-flow prediction for a city or lon/lat bounding box: OSM features, WorldPop population, and the New York checkpoint."
+readme = "README.md"
 authors = [
     { name = "QHS2020", email = "18337736+QHS2020@users.noreply.github.com" },
 ]

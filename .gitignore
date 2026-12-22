@@ -1,0 +1,16 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime output
+deepgravity_output/
+*.log
+
+# OS
+.DS_Store

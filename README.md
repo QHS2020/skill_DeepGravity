@@ -1,5 +1,9 @@
 # DeepGravity — mobility-flow prediction for any city or bounding box
 
+> **For teaching purpose ONLY.** This repository and its outputs are intended for
+> teaching and demonstration. Do not use them for operational, commercial or policy
+> decisions without independent validation.
+
 An agent skill + Python CLI (`deepgravity`) that predicts origin→destination
 mobility probabilities for a city name or a lon/lat bounding box. It combines
 the **DeepGravity** neural network with WorldPop population data and

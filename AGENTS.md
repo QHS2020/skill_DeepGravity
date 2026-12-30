@@ -8,8 +8,10 @@ Guidance for AI agents working on this repository (the `deepgravity` CLI and its
 - Python package `deepgravity` with console script `deepgravity`; the skill lives
   in `deepgravity/SKILL.md` (frontmatter name `deepgravity`).
 - Predicts destination probabilities for a city or lon/lat bbox with the
-  **New York-trained DeepGravity checkpoint** (shipped at
-  `src/deepgravity/data/model_DG_new_york.pt`, SHA-256 `6d4c7885...`).
+  New York DeepGravity checkpoint (shipped at
+  `src/deepgravity/data/model_DG_new_york.pt`, SHA-256 `6d4c7885...`); the
+  model architecture/methodology is from the upstream paper (Simini et al.
+  2021) and the checkpoint was trained by the maintainer, QHS2020.
 - Data: WorldPop API v3 `/batch` population per zone; OpenStreetMap 18 features
   (Overpass tiles or `--osm-pbf` with pyosmium); Photon geocoder.
 

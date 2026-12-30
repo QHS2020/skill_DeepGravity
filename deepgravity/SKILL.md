@@ -146,6 +146,8 @@ Options:
 
 ## Author, maintainer and copyright
 
+- Model and methodology: upstream DeepGravity paper (Simini et al., 2021, DOI 10.1038/s41467-021-26752-4)
+- Checkpoint: New York checkpoint trained by the maintainer QHS2020 following the upstream methodology
 - Author / maintainer: QHS2020 (https://github.com/QHS2020) - 18337736+QHS2020@users.noreply.github.com
 - Repository: https://github.com/QHS2020/skill_DeepGravity
 - Copyright (c) 2026 QHS2020. Code licence: MIT (see `LICENSE`); third-party attribution in `NOTICE.md`.

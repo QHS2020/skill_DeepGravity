@@ -4,7 +4,7 @@ This project is an independent CLI/skill wrapper. It redistributes a trained
 checkpoint and reuses the DeepGravity model recipe; please respect the terms
 below.
 
-## DeepGravity model (code architecture and checkpoint)
+## DeepGravity model (code architecture) and checkpoint
 
 - Simini, F., Barlacchi, G., Luca, M., Pappalardo, L. (2021).
   *A Deep Gravity model for mobility flows generation.* Nature Communications.
@@ -12,11 +12,13 @@ below.
 - Original implementation: https://github.com/scikit-mobility/DeepGravity
   (cited licence: CC-BY-4.0, see its `CITATION.cff`).
 - The network definition (`DeepGravityNet`) is a clean PyTorch port of the
-  original `NN_MultinomialRegression`, and the shipped checkpoint
-  `src/deepgravity/data/model_DG_new_york.pt` (SHA-256
+  original `NN_MultinomialRegression` from the upstream work; the model
+  architecture and methodology remain under the attribution terms of the
+  original work.
+- The shipped checkpoint `src/deepgravity/data/model_DG_new_york.pt` (SHA-256
   `6d4c78854e98e602f5da4f48d3f6ed27beb186a75382d95723cd1e659e01ba2a`) was
-  trained on New York data as part of the DeepGravity work. These components
-  remain under the attribution terms of the original work.
+  trained by the maintainer, QHS2020, following the upstream methodology on the
+  New York training data. The checkpoint author is the repository maintainer.
 
 ## Hangzhou reference data
 

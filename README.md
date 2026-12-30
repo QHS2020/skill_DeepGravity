@@ -15,21 +15,22 @@ OpenStreetMap: the only input is a place name or a bounding box.
 
 ## Provenance and scope
 
-- **The methodology and the data used in training all come from upstream
-  publications.** The DeepGravity model architecture, feature design, training
-  procedure and the training data (New York mobility/commuting observations and
-  their geospatial features) originate from the upstream DeepGravity work:
-  Simini, Barlacchi, Luca, Pappalardo (2021), *Nature Communications*,
-  DOI 10.1038/s41467-021-26752-4, and the original implementation
-  https://github.com/scikit-mobility/DeepGravity. No new model or training
-  dataset is proposed here.
-- **This repository wraps the trained upstream checkpoint into a reproducible
-  skill.** It ships the New York-trained checkpoint
-  (`src/deepgravity/data/model_DG_new_york.pt`, SHA-256 `6d4c7885...`) and adds
-  the engineering around it: city geocoding and OSM boundary/grid zones,
+- **The model comes from the upstream paper.** The DeepGravity network
+  architecture, feature design, training procedure and the training data (New
+  York mobility/commuting observations and their geospatial features) originate
+  from the upstream DeepGravity work: Simini, Barlacchi, Luca, Pappalardo
+  (2021), *Nature Communications*, DOI 10.1038/s41467-021-26752-4, and the
+  original implementation https://github.com/scikit-mobility/DeepGravity. No new
+  model architecture or training dataset is proposed here.
+- **The checkpoint was trained by the maintainer.** The shipped checkpoint
+  `src/deepgravity/data/model_DG_new_york.pt` (SHA-256 `6d4c7885...`) was
+  trained by the repository maintainer, QHS2020, following the upstream paper's
+  methodology and using the upstream New York training data. The checkpoint
+  author is the same as the repository maintainer: QHS2020.
+- **This repository wraps the trained checkpoint into a reproducible skill.**
+  Around the checkpoint it adds: city geocoding and OSM boundary/grid zones,
   WorldPop population lookup, OSM 18-feature extraction (Overpass or local
-  PBF), batched CPU inference, probability CSV, GeoJSON/summary and plots. The
-  checkpoint was trained upstream; this repository does not retrain it.
+  PBF), batched CPU inference, probability CSV, GeoJSON/summary and plots.
 - The Hangzhou reference fixture (`tests/fixtures/hangzhou_reference.json`)
   comes from the DeepGravity-Hangzhou transfer-inference project (the New York
   checkpoint applied to Hangzhou) and is used only as a numerical regression
@@ -149,9 +150,11 @@ population client, plots, CLI and pipeline tests.
 
 ## Attribution, licence and maintainer
 
-- **DeepGravity model and checkpoint** — Simini et al. (2021), CC-BY-4.0 (see
-  `NOTICE.md`). The shipped checkpoint is
-  `src/deepgravity/data/model_DG_new_york.pt`.
+- **DeepGravity model and methodology** — Simini et al. (2021), CC-BY-4.0 (see
+  `NOTICE.md`). The shipped checkpoint
+  `src/deepgravity/data/model_DG_new_york.pt` was trained by the maintainer
+  QHS2020 following the upstream methodology; the checkpoint author is the same
+  as the repository maintainer.
 - **WorldPop** — CC BY 4.0, DOI 10.5258/SOTON/WP00839.
 - **OpenStreetMap** — © OpenStreetMap contributors, ODbL 1.0.
 - **Project code** — MIT licence, see `LICENSE`; third-party attribution in

@@ -13,6 +13,28 @@ OpenStreetMap: the only input is a place name or a bounding box.
 > checkpoint transferred to the target area** — not calibrated local flow
 > counts. Read them as modelled relative attractiveness, not as observations.
 
+## Provenance and scope
+
+- **The methodology and the data used in training all come from upstream
+  publications.** The DeepGravity model architecture, feature design, training
+  procedure and the training data (New York mobility/commuting observations and
+  their geospatial features) originate from the upstream DeepGravity work:
+  Simini, Barlacchi, Luca, Pappalardo (2021), *Nature Communications*,
+  DOI 10.1038/s41467-021-26752-4, and the original implementation
+  https://github.com/scikit-mobility/DeepGravity. No new model or training
+  dataset is proposed here.
+- **This repository wraps the trained upstream checkpoint into a reproducible
+  skill.** It ships the New York-trained checkpoint
+  (`src/deepgravity/data/model_DG_new_york.pt`, SHA-256 `6d4c7885...`) and adds
+  the engineering around it: city geocoding and OSM boundary/grid zones,
+  WorldPop population lookup, OSM 18-feature extraction (Overpass or local
+  PBF), batched CPU inference, probability CSV, GeoJSON/summary and plots. The
+  checkpoint was trained upstream; this repository does not retrain it.
+- The Hangzhou reference fixture (`tests/fixtures/hangzhou_reference.json`)
+  comes from the DeepGravity-Hangzhou transfer-inference project (the New York
+  checkpoint applied to Hangzhou) and is used only as a numerical regression
+  test.
+
 ## Paper and citation
 
 - Simini, F., Barlacchi, G., Luca, M., Pappalardo, L. (2021).
